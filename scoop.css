@@ -1,0 +1,33 @@
+/* colors: beige, hotpink, yellow, black, white */
+*{margin:0; padding:0; font-family:Arial}
+body{background:beige}
+a{text-decoration:none; color:inherit}
+nav{display:flex; justify-content:space-between; align-items:center; padding:16px 40px}
+.logo{font-size:30px; font-weight:900}
+.logo span{color:hotpink}
+.nav-links{background:white; padding:5px; border-radius:100px}
+.nav-links a{padding:8px 16px; border-radius:100px}
+.nav-links a.active{background:black; color:white}
+.btn-dark{background:black; color:white; padding:12px 20px; border-radius:100px}
+.btn-white{background:white; color:black; padding:12px 20px; border-radius:100px}
+.btn-outline{background:transparent; color:white; border:1px solid white; padding:12px 20px; border-radius:100px}
+.cta{background:hotpink; color:white; border-radius:28px; padding:35px; display:flex; gap:30px; align-items:center; margin:20px}
+.left{flex:1}
+.sticker{background:yellow; color:black; padding:7px 13px; border-radius:100px; font-weight:bold}
+.cta h1{font-size:54px; margin:15px 0}
+.btns{display:flex; gap:10px; margin-top:20px; flex-wrap:wrap}
+.cta-img{width:290px; height:290px; border-radius:50%; border:8px solid white}
+
+/* animation */
+.left{animation:up 0.8s}
+.cta-img{animation:upar-neeche 3s infinite}
+@keyframes up{from{opacity:0} to{opacity:1}}
+@keyframes upar-neeche{50%{transform:translateY(-10px)}}
+
+/* responsive */
+@media(max-width:768px){
+  .nav-links{display:none}
+  .cta{flex-direction:column; text-align:center}
+  .cta h1{font-size:36px}
+  .cta-img{width:230px; height:230px}
+}
