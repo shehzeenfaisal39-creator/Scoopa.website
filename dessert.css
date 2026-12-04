@@ -1,0 +1,252 @@
+
+
+
+/* hero sectionn css */
+
+/* 2-Column Hero Layout */
+.dessertbox {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 140px 24px 60px; 
+  display: flex;
+  align-items: center;
+  gap:130px;
+  color: #2B1D16;
+  border: 2px solid grey;
+}
+
+/* Top Pink Pill Tag */
+.locationpill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #EB7EA1;
+  color: #FFFFFF;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  margin-bottom: 22px;
+  /* border: 2px solid black; */
+}
+
+.whitedot {
+  width: 6px;
+  height: 6px;
+  background-color: #FFFFFF;
+  border-radius: 50%;
+}
+
+/* Big Bold Headline */
+.maintitle {
+  font-size: clamp(46px, 6vw, 76px);
+  font-weight: 900;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  color: #2B1D16;
+  margin-bottom: 22px;
+}
+
+.rose {
+  color: #EB7EA1;
+}
+
+/* Cute Googly Eyes */
+.eyes {
+  display: inline-flex;
+  gap: 6px;
+  vertical-align: middle;
+  margin-left: 6px;
+}
+
+.eye {
+  width: 34px;
+  height: 44px;
+  background-color: #FFFFFF;
+  border: 2px solid #E5DCD0;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.pupil {
+  width: 14px;
+  height: 14px;
+  background-color: #2B1D16;
+  border-radius: 50%;
+  animation: lookAround 4s ease-in-out infinite alternate;
+}
+
+@keyframes lookAround {
+  0%   { transform: translate(-3px, 2px); }
+  100% { transform: translate(4px, -2px); }
+}
+
+/* Subtitle */
+.lead {
+  max-width: 440px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #5C473C;
+  margin-bottom: 30px;
+}
+
+/* Buttons Row */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 36px;
+}
+
+.berrybtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #E23A56;
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 14px 26px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 14px;
+  transition: transform 0.2s ease;
+}
+
+.berrybtn:hover {
+  transform: translateY(-2px);
+}
+
+.ringbtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #FDF6EC;
+  color: #2B1D16;
+  text-decoration: none;
+  padding: 13px 26px;
+  border-radius: 999px;
+  border: 1.5px solid #2B1D16;
+  font-weight: 700;
+  font-size: 14px;
+  transition: transform 0.2s ease;
+}
+
+.ringbtn:hover {
+  transform: translateY(-2px);
+}
+
+/* Bottom Mini Pill */
+.sweetpill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #FFFFFF;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #2B1D16;
+  box-shadow: 0 6px 18px rgba(43, 29, 22, 0.06);
+}
+
+.sprinkles {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.sprinkles i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* Right Side Image Collage */
+.photobox {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.faintword {
+  position: absolute;
+  top: -10px;
+  left: -90px;
+  font-size: 110px;
+  font-weight: 900;
+  color: rgba(43, 29, 22, 0.04);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Arched Photo Frame */
+.archframe {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 440px;
+  height: 460px;
+  border-radius: 220px 28px 220px 28px;
+  overflow: hidden;
+  border: 6px solid #FFFFFF;
+  box-shadow: 0 20px 45px rgba(43, 29, 22, 0.12);
+}
+
+.archframe img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Circular Gelato Cup Overlapping Bottom-Left */
+.roundscoop {
+  position: absolute;
+  bottom: -15px;
+  left: 0px;
+  z-index: 2;
+  width: 165px;
+  height: 165px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 6px solid #FFFFFF;
+  box-shadow: 0 14px 30px rgba(43, 29, 22, 0.15);
+  animation: floatScoop 4s ease-in-out infinite alternate;
+}
+
+.roundscoop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@keyframes floatScoop {
+  from { transform: translateY(0px); }
+  to   { transform: translateY(-10px); }
+}
+
+/* Tilted Golden Sticker */
+.goldtag {
+  position: absolute;
+  bottom: 12px;
+  right: -10px;
+  z-index: 3;
+  background-color: #F4A226;
+  color: #2B1D16;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 8px 18px;
+  border-radius: 999px;
+  transform: rotate(7deg);
+  box-shadow: 0 8px 20px rgba(244, 162, 38, 0.35);
+}
+
+/* Responsive Stack on Mobile */
+@media (max-width: 850px) {
+  .dessertbox {
+    grid-template-columns: 1fr;
+  }
+}
