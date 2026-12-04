@@ -12,14 +12,15 @@
   align-items: center;
   gap:130px;
   color: #2B1D16;
-  border: 2px solid grey;
+  /* border: 2px solid grey; */
 }
 
-/* Top Pink Pill Tag */
+
 .locationpill {
   display: flex;
   align-items: center;
   gap: 8px;
+  width: 250px;
   background-color: #EB7EA1;
   color: #FFFFFF;
   padding: 6px 14px;
@@ -170,6 +171,8 @@
   position: relative;
   display: flex;
   justify-content: center;
+  border: 1px solid grey;
+  width: 500px;
 }
 
 .faintword {
@@ -202,7 +205,7 @@
   object-fit: cover;
 }
 
-/* Circular Gelato Cup Overlapping Bottom-Left */
+
 .roundscoop {
   position: absolute;
   bottom: -15px;
@@ -244,9 +247,39 @@
   box-shadow: 0 8px 20px rgba(244, 162, 38, 0.35);
 }
 
-/* Responsive Stack on Mobile */
 @media (max-width: 850px) {
   .dessertbox {
-    grid-template-columns: 1fr;
+    flex-direction: column;
+    text-align: center;
+    padding: 110px 16px 50px;
+    gap: 40px;
+  }
+
+  .locationpill,
+  .lead {
+    margin-inline: auto;
+  }
+
+  .actions {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .photobox {
+    width: 100%;
+    max-width: 310px;
+    border: none;
+  }
+
+  .archframe {
+    height: 330px;
+  }
+
+  .roundscoop {
+    width: 100px;
+    height: 100px;
   }
 }
+
+
+
